@@ -1,0 +1,26 @@
+:root { --bg:#0f172a; --card:#111827; --text:#e5e7eb; --muted:#9ca3af; --accent:#2563eb; --danger:#ef4444; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial; background:var(--bg); color:var(--text); }
+a { color: var(--accent); text-decoration: none; }
+.container { min-height: 100dvh; display: grid; grid-template-rows: auto 1fr auto; }
+.nav { display:flex; gap:1rem; align-items:center; justify-content:space-between; padding:1rem 1.25rem; background:#0b1220; border-bottom:1px solid #1f2937; position:sticky; top:0; z-index:10; }
+.brand { margin:0; font-size:1.25rem; }
+.links a { margin-right:1rem; }
+.content { max-width: 980px; margin: 1.25rem auto; padding: 0 1rem; }
+.footer { padding:1rem; text-align:center; color:var(--muted); border-top:1px solid #1f2937; background:#0b1220; }
+h2 { margin-top:0; }
+.card { background:var(--card); padding:1rem; border:1px solid #1f2937; border-radius:12px; margin: 1rem 0; }
+.table { width:100%; border-collapse: collapse; background:var(--card); border-radius:12px; overflow:hidden; }
+.table th, .table td { border-bottom:1px solid #1f2937; padding: .6rem .8rem; text-align:left; }
+.table thead th { background:#0b1220; }
+.right { text-align:right; }
+.form { display:grid; gap:.75rem; max-width:560px; }
+.form label { display:grid; gap:.35rem; }
+input, textarea { background:#0b1220; border:1px solid #1f2937; color:var(--text); padding:.6rem .7rem; border-radius:8px; }
+button { background:#1f2937; color:var(--text); border:1px solid #374151; padding:.5rem .8rem; border-radius:8px; cursor:pointer; }
+button:hover { filter:brightness(1.1); }
+button.primary { background: var(--accent); border-color: #1d4ed8; }
+button.danger { background: var(--danger); border-color: #b91c1c; }
+.actions { display:flex; gap:.5rem; }
+.form-actions { display:flex; gap:.75rem; align-items:center; margin-top:.5rem; }
+code { background:#0b1220; padding:.1rem .35rem; border-radius:6px; }
